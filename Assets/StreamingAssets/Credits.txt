@@ -1,0 +1,70 @@
+STARLING
+
+Planet surfaces, Earth clouds and lights, Saturn ring and Milky Way
+Solar System Scope by INOVE, https://www.solarsystemscope.com/textures/
+Creative Commons Attribution 4.0 International, https://creativecommons.org/licenses/by/4.0/
+Rendered with custom lighting, colour grading and atmospheric effects. Includes Mercury, Uranus and the 8K Earth and cloud maps.
+
+Space Kit 2.0 by Kenney, https://opengameart.org/content/space-kit-remade
+CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Adapted craft_speederD, satelliteDish_detailed and meteor_detailed.
+
+Meta XR Interaction SDK Essentials by Meta Platforms, Inc. and affiliates
+Supplied under the Oculus SDK License Agreement, https://developer.oculus.com/licenses/oculussdk/
+
+Space Station Kit by Kenney, https://opengameart.org/content/space-station-kit
+CC0 1.0, https://creativecommons.org/publicdomain/zero/1.0/
+Adapted chair-armrest-headrest, floor-panel and wall-switch meshes.
+
+Poly Haven materials, CC0 1.0, https://polyhaven.com/license
+Fabric Pattern 05, https://polyhaven.com/a/fabric_pattern_05
+Leather Red 03, https://polyhaven.com/a/leather_red_03
+Wood Table 001, https://polyhaven.com/a/wood_table_001
+Albedo maps recoloured in the cabin shader.
+
+Meta Avatars SDK and packaged crew presets 0 and 1 (40.0.1)
+https://developers.meta.com/vr/documentation/unity/meta-avatars-overview/
+Meta XR Interaction SDK Essentials 210.0.0 for the tracked hand meshes and gestures.
+The Meta packages and samples are covered by their respective SDK licenses.
+
+Enceladus color mosaic (2014), PIA18435
+NASA/JPL-Caltech/Space Science Institute/Lunar and Planetary Institute
+https://science.nasa.gov/resource/color-map-of-enceladus-2014/
+Resampled for real-time use and blended with original procedural terrain.
+The terrain, vent timing, deposits and flight path are fictional.
+
+Reference sample data, 13–17 July 2005 TDB
+NASA/JPL Horizons, Saturn-centred ICRF, SAT441L
+https://ssd.jpl.nasa.gov/horizons/
+IAU orientation and triaxial dimensions from NASA/JPL NAIF pck00011
+https://naif.jpl.nasa.gov/pub/naif/generic_kernels/pck/pck00011.tpc
+
+Cassini ISS global mosaic at 100 m and stereo DEM at 200 m
+Schenk and McKinnon (2024), LPI, NASA, USGS Astrogeology
+https://astrogeology.usgs.gov/search/map/enceladus-cassini-global-mosaic-100m-schenk
+https://astrogeology.usgs.gov/search/map/enceladus-cassini-global-dem-200m-schenk
+Derived slope, brightness and elevation grids with local terrain blending.
+
+Cassini close-ups PIA06252 and PIA11113 used as illustrative surface detail
+NASA/JPL/Space Science Institute
+https://science.nasa.gov/photojournal/boulder-strewn-surface-narrow-angle-camera-view/
+https://science.nasa.gov/photojournal/damascus-sulcus-on-enceladus/
+
+NASA/JPL Horizons, DE441 and SAT441L geometric ICRF coordinates
+Earth and Saturn relative to Sun, Enceladus relative to Saturn, July 2005 to July 2035
+https://ssd-api.jpl.nasa.gov/doc/horizons.html
+
+Solar hologram, JPL DE440s type 2 position coefficients and Horizons comparison data
+https://naif.jpl.nasa.gov/pub/naif/generic_kernels/spk/planets/de440s.bsp
+https://ssd.jpl.nasa.gov/astro_par.html
+
+Cabin computer
+Original dialogue rendered offline with Piper (en_US-ljspeech-medium).
+https://huggingface.co/rhasspy/piper-voices/tree/main/en/en_US/ljspeech/medium
+LJ Speech dataset https://keithito.com/LJ-Speech-Dataset/
+
+BrightStars.bytes adapted from HYG v4.0 by David Nash / Astronexus
+https://github.com/astronexus/HYG-Database/tree/main/hyg/CURRENT
+Naked-eye subset converted to unit vectors, magnitude and colour index by Tools/stars.py.
+Both the source catalogue and this derived data file are CC BY-SA 4.0
+https://creativecommons.org/licenses/by-sa/4.0/

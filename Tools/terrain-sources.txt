@@ -1,0 +1,6 @@
+Source files in DEM, mosaic, boulder and Damascus order with SHA-256.
+
+7c08c46238cde6528c9143f0c667d42cd3bc6ac60c572595a7e6cad2d6775f91  https://asc-astropedia.s3.us-west-2.amazonaws.com/Enceladus/Cassini/Enceladus_Cassini_DEM_global_200m_schenk2024.tif
+1738c5cf8e856c7ae262d858261af0fbb32503a68a524884d36194afb23afcc5  https://asc-astropedia.s3.us-west-2.amazonaws.com/Enceladus/Cassini/Enceladus_Cassini_mosaic_global_100m_schenk2024.tif
+a16111d8105d10db0cfeb65f84fd0ad52544c6e700eb26570dc75c22e8146ef2  https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia06/pia06252/PIA06252.jpg
+9e86abc4565362fed5020fa59f9c0decf716d74aae51aa5065d8ce5f1fd03b8f  https://assets.science.nasa.gov/content/dam/science/psd/photojournal/pia/pia11/pia11113/PIA11113.jpg
