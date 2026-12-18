@@ -4,7 +4,7 @@ A hands-only Quest shuttle with a two-seat cockpit. Start seated and face forwar
 
 ![View from the Starling cockpit](Docs/Views/bridge.jpg)
 
-[Build and run on Quest](#run) · [Chairs](Docs/Views/crew.jpg)
+[Download Starling.apk for Quest](https://github.com/pishty1/starling/releases/latest/download/Starling.apk) · [Installation instructions and checksum](https://github.com/pishty1/starling/releases/latest) · [Build and run on Quest](#run) · [Chairs](Docs/Views/crew.jpg)
 
 ## Flying the expedition
 
@@ -221,7 +221,9 @@ The Hands page names the seven single-hand pose prefabs from Meta Interaction SD
 
 ## Run
 
-After building the APK locally, connect a developer-enabled Quest by USB and run `adb install -r Builds/Starling.apk`. Open **Starling** from Unknown Sources. The local test package is `com.skyborne.starling`.
+Download [Starling.apk](https://github.com/pishty1/starling/releases/latest/download/Starling.apk) and enable hand tracking and developer mode on your Quest. Connect the headset by USB, allow USB debugging and run `adb install -r Starling.apk` from your download folder with Android platform tools installed. Open **Starling** from Unknown Sources.
+
+For a local build, run `adb install -r Builds/Starling.apk` from the project directory. The package identifier is `com.skyborne.starling`.
 
 Open this **Starling** folder in Unity **6000.3.28f1**, open `Assets/Scenes/Starling.unity` and press Play. The cabin assembles at runtime. Right-drag to look, R to face forward and left-click the panel in the editor. Quest uses only hand input for commands. The rig in `Assets/Resources/Pilot.prefab` contains both tracked hand visuals and the gesture recognizers. Select **Starling → Rebuild Meta hand rig** after updating the SDK. Select **Starling → Build Quest test APK** with Android support installed for a local debug-signed build.
 
